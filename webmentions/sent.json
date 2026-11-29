@@ -39447,52 +39447,52 @@
       "targets": {
         "https://24shells.net/": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:40.674Z",
+          "lastAttempt": "2026-11-29T00:42:30.884Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/anomalyco/opencode": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:42.243Z",
+          "lastAttempt": "2026-11-29T00:42:33.142Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/BerriAI/litellm": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:41.276Z",
+          "lastAttempt": "2026-11-29T00:42:31.927Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/borgbackup/borg": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:42.681Z",
+          "lastAttempt": "2026-11-29T00:42:33.751Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/dmarcguardhq/parse-dmarc": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:43.304Z",
+          "lastAttempt": "2026-11-29T00:42:34.496Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/docker-mailserver/docker-mailserver": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:43.795Z",
+          "lastAttempt": "2026-11-29T00:42:35.122Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/fail2ban/fail2ban": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:44.254Z",
+          "lastAttempt": "2026-11-29T00:42:36.071Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/FlareSolverr/FlareSolverr": {
           "attempts": 1,
@@ -39503,264 +39503,264 @@
         },
         "https://github.com/GAM-team/got-your-back": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:41.765Z",
+          "lastAttempt": "2026-11-29T00:42:32.518Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/grafana/alloy": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:44.896Z",
+          "lastAttempt": "2026-11-29T00:42:36.747Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/grafana/grafana": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:45.740Z",
+          "lastAttempt": "2026-11-29T00:42:37.460Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/grafana/loki": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:46.274Z",
+          "lastAttempt": "2026-11-29T00:42:38.168Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/acntng": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:46.774Z",
+          "lastAttempt": "2026-11-29T00:42:39.036Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/art": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:47.215Z",
+          "lastAttempt": "2026-11-29T00:42:39.829Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/artgrabber": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:47.687Z",
+          "lastAttempt": "2026-11-29T00:42:40.655Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/cambridge": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:48.194Z",
+          "lastAttempt": "2026-11-29T00:42:41.407Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/code.natwelch.com": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:48.710Z",
+          "lastAttempt": "2026-11-29T00:42:42.133Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/etu-backend": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:49.148Z",
+          "lastAttempt": "2026-11-29T00:42:42.891Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/etu-web": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:49.658Z",
+          "lastAttempt": "2026-11-29T00:42:43.816Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/gotak": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:50.166Z",
+          "lastAttempt": "2026-11-29T00:42:44.493Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/harvestarr": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:50.623Z",
+          "lastAttempt": "2026-11-29T00:42:45.316Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/icco.me/blob/main/mist/docker-compose.yml": {
           "attempts": 1,
-          "error": "Discovery failed: 404",
-          "httpStatus": 404,
-          "lastAttempt": "2026-11-28T18:19:51.075Z",
+          "error": "Discovery failed: 503",
+          "httpStatus": 503,
+          "lastAttempt": "2026-11-29T00:42:45.692Z",
           "operation": "present",
           "status": "failed",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/images": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:51.537Z",
+          "lastAttempt": "2026-11-29T00:42:46.538Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/letterboxd-list-radarr": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:52.029Z",
+          "lastAttempt": "2026-11-29T00:42:47.488Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/lilguys.love": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:52.563Z",
+          "lastAttempt": "2026-11-29T00:42:48.462Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/linkbot": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:53.066Z",
+          "lastAttempt": "2026-11-29T00:42:49.280Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/opencode-server": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:53.499Z",
+          "lastAttempt": "2026-11-29T00:42:50.158Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/robot.villas": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:54.008Z",
+          "lastAttempt": "2026-11-29T00:42:51.049Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/roderick": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:54.475Z",
+          "lastAttempt": "2026-11-29T00:42:51.857Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/videos": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:54.925Z",
+          "lastAttempt": "2026-11-29T00:42:52.662Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/jjdenhertog/spotify-to-plex": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:55.369Z",
+          "lastAttempt": "2026-11-29T00:42:53.403Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/ollama/ollama": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:55.842Z",
+          "lastAttempt": "2026-11-29T00:42:54.052Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/openchamber/openchamber": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:56.321Z",
+          "lastAttempt": "2026-11-29T00:42:54.830Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/postgres/postgres": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:56.771Z",
+          "lastAttempt": "2026-11-29T00:42:55.429Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/prometheus/alertmanager": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:57.234Z",
+          "lastAttempt": "2026-11-29T00:42:56.116Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/prometheus/prometheus": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:57.737Z",
+          "lastAttempt": "2026-11-29T00:42:56.810Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/redis/redis": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:58.269Z",
+          "lastAttempt": "2026-11-29T00:42:57.510Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/rommapp/romm": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:58.736Z",
+          "lastAttempt": "2026-11-29T00:42:58.215Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/samschott/maestral": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:59.148Z",
+          "lastAttempt": "2026-11-29T00:42:58.974Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/slskd/slskd": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:19:59.598Z",
+          "lastAttempt": "2026-11-29T00:42:59.643Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/tailscale/tailscale": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:20:00.107Z",
+          "lastAttempt": "2026-11-29T00:43:00.349Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/utkuozdemir/nvidia_gpu_exporter": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:20:00.607Z",
+          "lastAttempt": "2026-11-29T00:43:01.045Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://images.natwelch.com/photos/2026/0S6T29AX83KE9.jpg": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:20:00.902Z",
+          "lastAttempt": "2026-11-29T00:43:01.535Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://images.natwelch.com/photos/2026/0S6T29CEW3KDA.jpg": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:20:01.094Z",
+          "lastAttempt": "2026-11-29T00:43:01.981Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://uptimerobot.com/": {
           "attempts": 1,
-          "lastAttempt": "2026-11-28T18:20:01.953Z",
+          "lastAttempt": "2026-11-29T00:43:03.231Z",
           "operation": "present",
           "status": "no-endpoint",
-          "version": "3bdf31c0a4353c6504c37f4079aa90250a459872423ac3f7c322fac6a8801480"
+          "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         }
       }
     },
