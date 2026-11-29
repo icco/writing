@@ -39593,10 +39593,10 @@
           "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
         },
         "https://github.com/icco/icco.me/blob/main/mist/docker-compose.yml": {
-          "attempts": 1,
-          "error": "Discovery failed: 503",
-          "httpStatus": 503,
-          "lastAttempt": "2026-11-29T00:42:45.692Z",
+          "attempts": 2,
+          "error": "Discovery failed: 404",
+          "httpStatus": 404,
+          "lastAttempt": "2026-11-29T06:26:11.303Z",
           "operation": "present",
           "status": "failed",
           "version": "b21b6832d9440def32a381ad56c9d10f81e4e5a0ea4360a545e67cf166a58c0d"
