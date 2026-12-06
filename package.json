@@ -25,11 +25,11 @@
   },
   "dependencies": {
     "@google/genai": "^3.7.0",
-    "@icco/react-common": "^2026.11203.1",
+    "@icco/react-common": "^2026.11205.1",
     "@mdx-js/mdx": "^3.1.1",
     "@opentelemetry/api": "~1.10.0",
     "@vercel/otel": "^2.3.0",
-    "@wooorm/starry-night": "^3.11.0",
+    "@wooorm/starry-night": "^3.12.0",
     "date-fns": "^4.4.0",
     "feed": "^6.0.0",
     "got": "^16.2.0",
