@@ -24,7 +24,7 @@
     "webmentions:send": "tsx scripts/send-webmentions.ts"
   },
   "dependencies": {
-    "@google/genai": "^3.11.1",
+    "@google/genai": "^3.12.0",
     "@icco/react-common": "^2026.11214.1",
     "@mdx-js/mdx": "^3.1.1",
     "@opentelemetry/api": "~1.10.0",
