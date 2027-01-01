@@ -39593,10 +39593,10 @@
           "version": "c2cdf22fc88109dbd96a00e9127a077d2ba128688b2bd2c79046da0fa7e86bfe"
         },
         "https://github.com/icco/icco.me/blob/main/mist/docker-compose.yml": {
-          "attempts": 1,
+          "attempts": 2,
           "error": "Discovery failed: 404",
           "httpStatus": 404,
-          "lastAttempt": "2026-12-31T18:20:14.130Z",
+          "lastAttempt": "2027-01-01T00:39:46.962Z",
           "operation": "present",
           "status": "failed",
           "version": "c2cdf22fc88109dbd96a00e9127a077d2ba128688b2bd2c79046da0fa7e86bfe"
@@ -40037,27 +40037,24 @@
           "version": "8339947c5828f862ce2f13fb924d5d34b6699f894129372734af68e71040fd56"
         },
         "https://web.archive.org/web/20230609053213/https://www.goodreads.com/book/show/18652140-distributed-systems-for-fun-and-profit": {
-          "attempts": 1,
-          "error": "The operation was aborted due to timeout",
-          "lastAttempt": "2026-12-31T18:21:05.163Z",
+          "attempts": 2,
+          "lastAttempt": "2027-01-01T00:40:14.363Z",
           "operation": "present",
-          "status": "failed",
+          "status": "no-endpoint",
           "version": "8339947c5828f862ce2f13fb924d5d34b6699f894129372734af68e71040fd56"
         },
         "https://web.archive.org/web/20240119220014/https://www.goodreads.com/book/show/66678.Exile": {
-          "attempts": 1,
-          "error": "The operation was aborted due to timeout",
-          "lastAttempt": "2026-12-31T18:21:15.194Z",
+          "attempts": 2,
+          "lastAttempt": "2027-01-01T00:40:15.577Z",
           "operation": "present",
-          "status": "failed",
+          "status": "no-endpoint",
           "version": "8339947c5828f862ce2f13fb924d5d34b6699f894129372734af68e71040fd56"
         },
         "https://web.archive.org/web/20250528215549/https://www.nytimes.com/2015/03/27/nyregion/reports-of-explosion-in-east-village.html?_r=0": {
-          "attempts": 1,
-          "error": "The operation was aborted due to timeout",
-          "lastAttempt": "2026-12-31T18:21:25.221Z",
+          "attempts": 2,
+          "lastAttempt": "2027-01-01T00:40:17.607Z",
           "operation": "present",
-          "status": "failed",
+          "status": "no-endpoint",
           "version": "8339947c5828f862ce2f13fb924d5d34b6699f894129372734af68e71040fd56"
         },
         "https://www.flickr.com/photos/icco/16320069893/": {
